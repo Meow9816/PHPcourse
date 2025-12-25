@@ -8,3 +8,6 @@ if (mysqli_num_rows($result) > 0) {
     echo "Username: {$row['user']}<br>";
 } else {
     echo "No user found.";
+}
+mysqli_close($conn);
+?>
